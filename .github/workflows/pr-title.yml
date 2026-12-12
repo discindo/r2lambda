@@ -4,8 +4,7 @@
 name: PR title
 
 on:
-  # Safe with pull_request_target: the PR code is never checked out.
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - reopened
