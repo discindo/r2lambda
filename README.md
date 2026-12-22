@@ -2,7 +2,11 @@
 
 <!-- badges: start -->
 
+[![CRAN status](https://www.r-pkg.org/badges/version/r2lambda)](https://cran.r-project.org/package=r2lambda)
+[![CRAN downloads](https://cranlogs.r-pkg.org/badges/r2lambda)](https://cran.r-project.org/package=r2lambda)
+[![CRAN total downloads](https://cranlogs.r-pkg.org/badges/grand-total/r2lambda)](https://cran.r-project.org/package=r2lambda)
 [![R-CMD-check](https://github.com/discindo/r2lambda/actions/workflows/R-CMD-check.yml/badge.svg?branch=main)](https://github.com/discindo/r2lambda/actions/workflows/R-CMD-check.yml)
+[![pkgdown](https://github.com/discindo/r2lambda/actions/workflows/pkgdown.yml/badge.svg?branch=main)](https://github.com/discindo/r2lambda/actions/workflows/pkgdown.yml)
 [![Codecov test
 coverage](https://codecov.io/gh/discindo/r2lambda/graph/badge.svg)](https://app.codecov.io/gh/discindo/r2lambda)
 <!-- badges: end -->
