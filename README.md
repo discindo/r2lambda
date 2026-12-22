@@ -2,13 +2,12 @@
 
 <!-- badges: start -->
 
-[![CRAN status](https://www.r-pkg.org/badges/version/r2lambda)](https://cran.r-project.org/package=r2lambda)
-[![CRAN downloads](https://cranlogs.r-pkg.org/badges/r2lambda)](https://cran.r-project.org/package=r2lambda)
-[![CRAN total downloads](https://cranlogs.r-pkg.org/badges/grand-total/r2lambda)](https://cran.r-project.org/package=r2lambda)
 [![R-CMD-check](https://github.com/discindo/r2lambda/actions/workflows/R-CMD-check.yml/badge.svg?branch=main)](https://github.com/discindo/r2lambda/actions/workflows/R-CMD-check.yml)
-[![pkgdown](https://github.com/discindo/r2lambda/actions/workflows/pkgdown.yml/badge.svg?branch=main)](https://github.com/discindo/r2lambda/actions/workflows/pkgdown.yml)
-[![Codecov test
-coverage](https://codecov.io/gh/discindo/r2lambda/graph/badge.svg)](https://app.codecov.io/gh/discindo/r2lambda)
+[![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/r2lambda)](https://CRAN.R-project.org/package=r2lambda)
+[![CRAN_Downloads](https://cranlogs.r-pkg.org/badges/grand-total/r2lambda)](https://CRAN.R-project.org/package=r2lambda)
+[![DOI](https://img.shields.io/badge/DOI-10.32614%2FCRAN.package.r2lambda-blue)](https://doi.org/10.32614/CRAN.package.r2lambda)
+[![Coverage Status](https://codecov.io/gh/discindo/r2lambda/branch/main/graph/badge.svg)](https://app.codecov.io/gh/discindo/r2lambda/branch/main)
+[![r2lambda status badge](https://discindo.r-universe.dev/r2lambda/badges/version)](https://discindo.r-universe.dev/r2lambda)
 <!-- badges: end -->
 
 The goal of `r2lambda` is to make it easier to go from an `R` script
